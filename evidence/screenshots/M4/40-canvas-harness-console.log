@@ -1,0 +1,208 @@
+index.ts:98 [HeliosNetworkHeatmap] constructor
+index.ts:184 [HeliosNetworkHeatmap] getOutputSchema ObjectformFactor: 1[[Prototype]]: Object
+index.ts:107 [HeliosNetworkHeatmap] init Object
+index.ts:224 [HeliosNetworkHeatmap] applying page size Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #1 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #2 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #3 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #4 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #5 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #6 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #7 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #8 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #9 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #10 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #11 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #12 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #13 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #14 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #15 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #16 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #17 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #18 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #19 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #20 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #21 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #22 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #23 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #24 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #25 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #26 Object
+index.ts:201 [HeliosNetworkHeatmap] destroy
+index.ts:98 [HeliosNetworkHeatmap] constructor
+index.ts:184 [HeliosNetworkHeatmap] getOutputSchema Object
+index.ts:107 [HeliosNetworkHeatmap] init Object
+index.ts:224 [HeliosNetworkHeatmap] applying page size Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #1 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #2 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #3 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #4 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #5 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #6 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #7 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #8 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #9 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #10 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #11 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #12 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #13 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #14 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #15 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #16 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #17 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #18 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #19 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #20 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #21 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #22 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #23 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #24 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #25 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #26 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #27 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #28 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #29 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #30 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #31 ObjectallocatedHeight: 480allocatedWidth: 820columns: (4) [{…}, {…}, {…}, {…}]0: {name: 'hel_customerscount', alias: 'heatValue', displayName: 'Customers Count', dataType: 'Decimal', order: -1, …}1: {name: 'hel_name', alias: 'tileLabel', displayName: 'Name', dataType: 'SingleLine.Text', order: -1, …}2: {name: 'hel_name', alias: 'hel_name', displayName: 'Name', dataType: 'SingleLine.Text', order: 1, …}3: {name: 'createdon', alias: 'createdon', displayName: 'Created On', dataType: 'DateAndTime.DateAndTime', order: 2, …}length: 4[[Prototype]]: Array(0)error: falseerrorMessage: ""firstThreeTiles: (3) [{…}, {…}, {…}]heatColumn: {name: 'hel_customerscount', match: 'alias'}heatRange: {min: 972, max: 51527}isDarkTheme: falselabelColumn: {name: 'hel_name', match: 'alias'}loading: falsepaging: {totalResultCount: 60, pageSize: 12, firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, …}recordCount: 12selectedIds: []sort: {name: 'hel_name', direction: 'ascending'}targetEntity: "hel_substation"themeSource: "host"updatedProperties: []viewId: ""viewTitle: ""[[Prototype]]: Object
+index.ts:48 [AssetHealthGauge] constructor
+PlatformServices.ts:57 [AssetHealthGauge.services] capabilities Objectbarcode: truelookup: truewebApi: true[[Prototype]]: Objectconstructor: ƒ Object()hasOwnProperty: ƒ hasOwnProperty()isPrototypeOf: ƒ isPrototypeOf()propertyIsEnumerable: ƒ propertyIsEnumerable()toLocaleString: ƒ toLocaleString()toString: ƒ toString()valueOf: ƒ valueOf()__defineGetter__: ƒ __defineGetter__()__defineSetter__: ƒ __defineSetter__()__lookupGetter__: ƒ __lookupGetter__()__lookupSetter__: ƒ __lookupSetter__()__proto__: (...)get __proto__: ƒ __proto__()set __proto__: ƒ __proto__()
+index.ts:57 [AssetHealthGauge] init ObjectallocatedWidth: -1capabilities: {webApi: true, lookup: true, barcode: true}barcode: truelookup: truewebApi: true[[Prototype]]: Objectconstructor: ƒ Object()hasOwnProperty: ƒ hasOwnProperty()isPrototypeOf: ƒ isPrototypeOf()propertyIsEnumerable: ƒ propertyIsEnumerable()toLocaleString: ƒ toLocaleString()toString: ƒ toString()valueOf: ƒ valueOf()__defineGetter__: ƒ __defineGetter__()__defineSetter__: ƒ __defineSetter__()__lookupGetter__: ƒ __lookupGetter__()__lookupSetter__: ƒ __lookupSetter__()__proto__: (...)get __proto__: ƒ __proto__()set __proto__: ƒ __proto__()fluentTheme: "provided"formFactor: 1isDarkTheme: falselanguageId: 1033restoredState: nulluserName: null[[Prototype]]: Objectconstructor: ƒ Object()hasOwnProperty: ƒ hasOwnProperty()isPrototypeOf: ƒ isPrototypeOf()propertyIsEnumerable: ƒ propertyIsEnumerable()toLocaleString: ƒ toLocaleString()toString: ƒ toString()valueOf: ƒ valueOf()__defineGetter__: ƒ __defineGetter__()__defineSetter__: ƒ __defineSetter__()__lookupGetter__: ƒ __lookupGetter__()__lookupSetter__: ƒ __lookupSetter__()__proto__: (...)get __proto__: ƒ __proto__()set __proto__: ƒ __proto__()
+index.ts:136 [HeliosNetworkHeatmap] updateView #32 Object
+index.ts:74 [AssetHealthGauge] updateView #1 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #33 Object
+index.ts:74 [AssetHealthGauge] updateView #2 Object
+index.ts:74 [AssetHealthGauge] updateView #3 Object
+index.ts:74 [AssetHealthGauge] updateView #4 Object
+index.ts:74 [AssetHealthGauge] updateView #5 Object
+PlatformServices.ts:73 [AssetHealthGauge.services] retrieveMultipleRecords Objectentity: "hel_inspection"query: "?$select=hel_name,hel_inspectiondate,hel_resultinghealthindex&$filter=_hel_asset_value eq c842eff1-b3ab-f111-aaac-002248c75f1e&$orderby=hel_inspectiondate desc&$top=5"[[Prototype]]: Object
+index.ts:74 [AssetHealthGauge] updateView #6 Object
+index.ts:74 [AssetHealthGauge] updateView #7 Object
+index.ts:74 [AssetHealthGauge] updateView #8 Object
+index.ts:74 [AssetHealthGauge] updateView #9 Object
+index.ts:74 [AssetHealthGauge] updateView #10 Object
+index.ts:74 [AssetHealthGauge] updateView #11 Object
+index.ts:74 [AssetHealthGauge] updateView #12 Object
+index.ts:74 [AssetHealthGauge] updateView #13 Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #34 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}allocatedHeight: 480allocatedWidth: 820columns: (4) [{…}, {…}, {…}, {…}]0: {name: 'hel_customerscount', alias: 'heatValue', displayName: 'Customers Count', dataType: 'Decimal', order: -1, …}1: {name: 'hel_name', alias: 'tileLabel', displayName: 'Name', dataType: 'SingleLine.Text', order: -1, …}2: {name: 'hel_name', alias: 'hel_name', displayName: 'Name', dataType: 'SingleLine.Text', order: 1, …}3: {name: 'createdon', alias: 'createdon', displayName: 'Created On', dataType: 'DateAndTime.DateAndTime', order: 2, …}length: 4[[Prototype]]: Array(0)error: falseerrorMessage: ""firstThreeTiles: (3) [{…}, {…}, {…}]heatColumn: {name: 'hel_customerscount', match: 'alias'}heatRange: {min: 972, max: 51527}isDarkTheme: falselabelColumn: {name: 'hel_name', match: 'alias'}loading: falsepaging: {totalResultCount: 60, pageSize: 12, firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, …}recordCount: 12selectedIds: []sort: {name: 'hel_name', direction: 'ascending'}targetEntity: "hel_substation"themeSource: "host"updatedProperties: []viewId: ""viewTitle: ""[[Prototype]]: Object
+index.ts:74 [AssetHealthGauge] updateView #14 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #35 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}allocatedHeight: 480allocatedWidth: 820columns: (4) [{…}, {…}, {…}, {…}]error: falseerrorMessage: ""firstThreeTiles: (3) [{…}, {…}, {…}]heatColumn: {name: 'hel_customerscount', match: 'alias'}heatRange: {min: 972, max: 51527}isDarkTheme: falselabelColumn: {name: 'hel_name', match: 'alias'}loading: falsepaging: {totalResultCount: 60, pageSize: 12, firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, …}recordCount: 12selectedIds: []sort: {name: 'hel_name', direction: 'ascending'}targetEntity: "hel_substation"themeSource: "host"updatedProperties: []viewId: ""viewTitle: ""[[Prototype]]: Object
+index.ts:74 [AssetHealthGauge] updateView #15 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}allocatedHeight: 620allocatedWidth: 480assetId: "c842eff1-b3ab-f111-aaac-002248c75f1e"disabled: falseformatted: "72"raw: 72serialNumber: "TX-N-0001-SN"updatedProperties: [][[Prototype]]: Object
+PlatformServices.ts:125 [AssetHealthGauge.services] getBarcodeValue
+PlatformServices.ts:125 [AssetHealthGauge.services] getBarcodeValue
+index.ts:136 [HeliosNetworkHeatmap] updateView #36 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #16 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #37 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #17 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:74 [AssetHealthGauge] updateView #18 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:74 [AssetHealthGauge] updateView #19 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:74 [AssetHealthGauge] updateView #20 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #38 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #21 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:74 [AssetHealthGauge] updateView #22 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #39 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #23 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #40 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #24 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'setSelectedRecordIds([c542eff1-b3ab-f111-aaac-002248c75f1e])', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:49 [HeliosNetworkHeatmap] selection changed {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #41 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:193 [HeliosNetworkHeatmap] getOutputs {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #42 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'setSelectedRecordIds([b2baf1ea-86be-f111-aaaf-002248c75f1e])', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:49 [HeliosNetworkHeatmap] selection changed {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #43 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:193 [HeliosNetworkHeatmap] getOutputs {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #44 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'setSelectedRecordIds([b1baf1ea-86be-f111-aaaf-002248c75f1e])', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:49 [HeliosNetworkHeatmap] selection changed {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #45 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:193 [HeliosNetworkHeatmap] getOutputs {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #46 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}allocatedHeight: 480allocatedWidth: 820columns: (4) [{…}, {…}, {…}, {…}]error: falseerrorMessage: ""firstThreeTiles: (3) [{…}, {…}, {…}]heatColumn: {name: 'hel_customerscount', match: 'alias'}heatRange: {min: 972, max: 51527}isDarkTheme: falselabelColumn: {name: 'hel_name', match: 'alias'}loading: falsepaging: {totalResultCount: 60, pageSize: 12, firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, …}recordCount: 12selectedIds: ['b1baf1ea-86be-f111-aaaf-002248c75f1e']sort: {name: 'hel_name', direction: 'ascending'}targetEntity: "hel_substation"themeSource: "host"updatedProperties: (2) ['SelectedSubstation', 'parameters']viewId: ""viewTitle: ""[[Prototype]]: Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'openDatasetItem(b1baf1ea-86be-f111-aaaf-002248c75f1e)', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'sorting = [hel_customerscount descending]', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'refresh', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #47 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:128 [HeliosNetworkHeatmap] selection dropped, record no longer loaded {id: 'b1baf1ea-86be-f111-aaaf-002248c75f1e'}
+index.ts:136 [HeliosNetworkHeatmap] updateView #48 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:193 [HeliosNetworkHeatmap] getOutputs {selected: null}
+index.ts:136 [HeliosNetworkHeatmap] updateView #49 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadExactPage(2)', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #50 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}allocatedHeight: 480allocatedWidth: 820columns: (4) [{…}, {…}, {…}, {…}]error: falseerrorMessage: ""firstThreeTiles: (3) [{…}, {…}, {…}]heatColumn: {name: 'hel_customerscount', match: 'alias'}heatRange: {min: 15000, max: 31590}isDarkTheme: falselabelColumn: {name: 'hel_name', match: 'alias'}loading: falsepaging: {totalResultCount: 60, pageSize: 12, firstPageNumber: 2, lastPageNumber: 2, hasNextPage: true, …}recordCount: 12selectedIds: []sort: {name: 'hel_customerscount', direction: 'descending'}targetEntity: "hel_substation"themeSource: "host"updatedProperties: (3) ['dataset', 'page', 'records']viewId: ""viewTitle: ""[[Prototype]]: Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadNextPage()', firstPageNumber: 2, lastPageNumber: 2, hasNextPage: true, hasPreviousPage: true, …}firstPageNumber: 2hasNextPage: truehasPreviousPage: truelabel: "paging.loadNextPage()"lastPageNumber: 2loading: false[[Prototype]]: Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #51 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}allocatedHeight: 480allocatedWidth: 820columns: (4) [{…}, {…}, {…}, {…}]error: falseerrorMessage: ""firstThreeTiles: (3) [{…}, {…}, {…}]heatColumn: {name: 'hel_customerscount', match: 'alias'}heatRange: {min: 6156, max: 31590}isDarkTheme: falselabelColumn: {name: 'hel_name', match: 'alias'}loading: falsepaging: {totalResultCount: 60, pageSize: 12, firstPageNumber: 2, lastPageNumber: 3, hasNextPage: true, …}recordCount: 24selectedIds: []sort: {name: 'hel_customerscount', direction: 'descending'}targetEntity: "hel_substation"themeSource: "host"updatedProperties: (3) ['dataset', 'page', 'records']viewId: ""viewTitle: ""[[Prototype]]: Object
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadExactPage(1)', firstPageNumber: 2, lastPageNumber: 3, hasNextPage: true, hasPreviousPage: true, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #52 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'sorting = [hel_customerscount descending]', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'refresh', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #53 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'sorting = [hel_customerscount ascending]', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'refresh', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #54 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'sorting = [hel_name ascending]', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'refresh', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #55 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.reset()', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #56 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #57 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #25 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #58 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #26 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #59 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #27 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #60 {updatedProperties: Array(0), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:74 [AssetHealthGauge] updateView #28 {updatedProperties: Array(0), raw: 72, formatted: '72', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'setSelectedRecordIds([c542eff1-b3ab-f111-aaac-002248c75f1e])', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:49 [HeliosNetworkHeatmap] selection changed {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #61 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:193 [HeliosNetworkHeatmap] getOutputs {selected: {…}}
+index.ts:136 [HeliosNetworkHeatmap] updateView #62 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadExactPage(2)', firstPageNumber: 1, lastPageNumber: 1, hasNextPage: true, hasPreviousPage: false, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #63 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:128 [HeliosNetworkHeatmap] selection dropped, record no longer loaded {id: 'c542eff1-b3ab-f111-aaac-002248c75f1e'}
+index.ts:136 [HeliosNetworkHeatmap] updateView #64 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:193 [HeliosNetworkHeatmap] getOutputs {selected: null}
+index.ts:136 [HeliosNetworkHeatmap] updateView #65 {updatedProperties: Array(2), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadNextPage()', firstPageNumber: 2, lastPageNumber: 2, hasNextPage: true, hasPreviousPage: true, …}firstPageNumber: 2hasNextPage: truehasPreviousPage: truelabel: "paging.loadNextPage()"lastPageNumber: 2loading: false[[Prototype]]: Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #66 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'sorting = [hel_customerscount descending]', firstPageNumber: 2, lastPageNumber: 3, hasNextPage: true, hasPreviousPage: true, …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'refresh', firstPageNumber: 2, lastPageNumber: 3, hasNextPage: true, hasPreviousPage: true, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #67 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadExactPage(4)', firstPageNumber: 2, lastPageNumber: 3, hasNextPage: true, hasPreviousPage: true, …}
+index.ts:136 [HeliosNetworkHeatmap] updateView #68 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadNextPage()', firstPageNumber: 4, lastPageNumber: 4, hasNextPage: true, hasPreviousPage: true, …}firstPageNumber: 4hasNextPage: truehasPreviousPage: truelabel: "paging.loadNextPage()"lastPageNumber: 4loading: false[[Prototype]]: Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #69 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:253 [HeliosNetworkHeatmap] dataset call {label: 'paging.loadExactPage(3)', firstPageNumber: 4, lastPageNumber: 5, hasNextPage: false, hasPreviousPage: true, …}firstPageNumber: 4hasNextPage: falsehasPreviousPage: truelabel: "paging.loadExactPage(3)"lastPageNumber: 5loading: false[[Prototype]]: Object
+index.ts:136 [HeliosNetworkHeatmap] updateView #70 {updatedProperties: Array(3), loading: false, error: false, errorMessage: '', targetEntity: 'hel_substation', …}
+index.ts:34 [AssetHealthGauge] user changed value {from: 72, to: 70}
+index.ts:34 [AssetHealthGauge] user changed value {from: 70, to: 69}
+index.ts:34 [AssetHealthGauge] user changed value {from: 69, to: 69}
+index.ts:34 [AssetHealthGauge] user changed value {from: 69, to: 68}
+index.ts:34 [AssetHealthGauge] user changed value {from: 68, to: 68}
+index.ts:34 [AssetHealthGauge] user changed value {from: 68, to: 68}
+index.ts:34 [AssetHealthGauge] user changed value {from: 68, to: 67}
+index.ts:34 [AssetHealthGauge] user changed value {from: 67, to: 67}
+index.ts:34 [AssetHealthGauge] user changed value {from: 67, to: 67}
+index.ts:34 [AssetHealthGauge] user changed value {from: 67, to: 66}
+index.ts:114 [AssetHealthGauge] getOutputs {healthIndex: 66, lastScanResult: undefined}
+index.ts:74 [AssetHealthGauge] updateView #29 {updatedProperties: Array(2), raw: 66, formatted: '66', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:34 [AssetHealthGauge] user changed value {from: 66, to: 65}
+index.ts:34 [AssetHealthGauge] user changed value {from: 65, to: 65}
+index.ts:34 [AssetHealthGauge] user changed value {from: 65, to: 65}
+index.ts:34 [AssetHealthGauge] user changed value {from: 65, to: 64}
+index.ts:34 [AssetHealthGauge] user changed value {from: 64, to: 64}
+index.ts:34 [AssetHealthGauge] user changed value {from: 64, to: 64}
+index.ts:34 [AssetHealthGauge] user changed value {from: 64, to: 63}
+index.ts:34 [AssetHealthGauge] user changed value {from: 63, to: 63}
+index.ts:114 [AssetHealthGauge] getOutputs {healthIndex: 63, lastScanResult: undefined}
+index.ts:74 [AssetHealthGauge] updateView #30 {updatedProperties: Array(2), raw: 63, formatted: '63', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:42 [AssetHealthGauge] scan result {result: 'Mismatch'}
+index.ts:114 [AssetHealthGauge] getOutputs {healthIndex: 63, lastScanResult: 'Mismatch'}
+index.ts:74 [AssetHealthGauge] updateView #31 {updatedProperties: Array(2), raw: 63, formatted: '63', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+index.ts:42 [AssetHealthGauge] scan result {result: 'Match'}
+index.ts:114 [AssetHealthGauge] getOutputs {healthIndex: 63, lastScanResult: 'Match'}
+index.ts:74 [AssetHealthGauge] updateView #32 {updatedProperties: Array(2), raw: 63, formatted: '63', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001-SN', …}
+PlatformServices.ts:125 [AssetHealthGauge.services] getBarcodeValue
