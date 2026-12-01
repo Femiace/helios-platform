@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ImportExportXml version="9.2.26084.149" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26084.149" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26084.00149">
+<ImportExportXml version="9.2.26111.149" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26111.149" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26111.00149">
   <SolutionManifest>
     <UniqueName>HELIOSCore</UniqueName>
     <LocalizedNames>
@@ -110,14 +110,14 @@
     </RootComponents>
     <MissingDependencies>
       <MissingDependency>
-        <Required type="181" schemaName="NonRelational Data Provider" displayName="NonRelational Data Provider" solution="NonRelationalDataProvider (9.1.0.477)" id="{1d9bde74-9ebd-4da9-8ff5-aa74945b9f74}">
-          <package appName="NonRelational Data Provider Package" version="9.1.0.477">NonRelationalCustomActions (9.1.0.477)</package>
+        <Required type="181" schemaName="NonRelational Data Provider" displayName="NonRelational Data Provider" solution="NonRelationalDataProvider (9.1.0.483)" id="{1d9bde74-9ebd-4da9-8ff5-aa74945b9f74}">
+          <package appName="NonRelational Data Provider Package" version="9.1.0.483">NonRelationalCustomActions (9.1.0.483)</package>
         </Required>
         <Dependent type="1" schemaName="hel_assettelemetry" displayName="Asset Telemetry" />
       </MissingDependency>
       <MissingDependency>
-        <Required type="183" schemaName="NonRelational Data Provider" displayName="NonRelational Data Provider" solution="NonRelationalDataProvider (9.1.0.477)" id="{19897b6e-b2c2-461c-8f32-5a2413028030}">
-          <package appName="NonRelational Data Provider Package" version="9.1.0.477">NonRelationalCustomActions (9.1.0.477)</package>
+        <Required type="183" schemaName="NonRelational Data Provider" displayName="NonRelational Data Provider" solution="NonRelationalDataProvider (9.1.0.483)" id="{19897b6e-b2c2-461c-8f32-5a2413028030}">
+          <package appName="NonRelational Data Provider Package" version="9.1.0.483">NonRelationalCustomActions (9.1.0.483)</package>
         </Required>
         <Dependent type="1" schemaName="hel_assettelemetry" displayName="Asset Telemetry" />
       </MissingDependency>
@@ -126,8 +126,16 @@
         <Dependent type="60" displayName="Outage Event Main" parentDisplayName="Outage Event" id="{11ea28cf-6aaf-f111-aaac-002248c75f1e}" />
       </MissingDependency>
       <MissingDependency>
-        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2608.4008)">
-          <package appName="Base Custom Controls" version="9.0.2608.4008">BaseCustomControlsCore (9.0.2608.4008)</package>
+        <Required type="66" schemaName="hel_Helios.AssetHealthGauge" displayName="hel_Helios.AssetHealthGauge" solution="Active" />
+        <Dependent type="60" displayName="Grid Asset Main" parentDisplayName="Grid Asset" id="{9aad493e-4bb0-f111-aaac-002248c75f1e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="hel_Helios.HeliosNetworkHeatmap" displayName="hel_Helios.HeliosNetworkHeatmap" solution="Active" />
+        <Dependent type="26" schemaName="Substations by Region" displayName="Substations by Region" parentSchemaName="hel_substation" parentDisplayName="Substation" id="{785bf7de-4eac-f111-aaac-002248c75f1e}" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2611.1008)">
+          <package appName="Base Custom Controls" version="9.0.2611.1008">BaseCustomControlsCore (9.0.2611.1008)</package>
         </Required>
         <Dependent type="60" displayName="Outage Event Main" parentDisplayName="Outage Event" id="{11ea28cf-6aaf-f111-aaac-002248c75f1e}" />
       </MissingDependency>

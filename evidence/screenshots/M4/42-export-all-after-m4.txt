@@ -1,0 +1,219 @@
+﻿New default profile:
+    * UNIVERSAL HELIOS-DEV-SPN                 : 1070f820-8eb7-44fa-a135-f094d5c15310     Public https://helios-dev.crm11.dynamics.com/  
+
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Publishing All Customizations...
+
+Published All Customizations.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+
+Unpacking Solution...
+Read-only files will be over-written or deleted.
+
+Extracting C:\dev\helios-platform\artifacts\HELIOSCore.zip and C:\dev\helios-platform\artifacts\HELIOSCore_managed.zip to C:\dev\helios-platform\solutions\HELIOSCore
+
+Skipping localization
+Processing Component: Entities
+ - hel_asset
+ - hel_AssetTelemetry
+ - hel_ComplianceRule
+ - hel_EngineerProfile
+ - hel_FieldNote
+ - hel_Inspection
+ - hel_IntegrationLog
+ - hel_Outage
+ - hel_Region
+ - hel_RiskScore
+ - hel_SlaDefinition
+ - hel_Substation
+ - hel_WorkOrder
+ - SystemUser
+Processing Component: Roles
+ - HELIOS Asset Planner
+ - HELIOS Compliance Auditor
+ - HELIOS Control Room Operator
+ - HELIOS Field Engineer
+ - HELIOS Integration Service
+ - HELIOS Regional Manager
+Processing Component: Workflows
+ - Lock closed outage
+Processing Component: FieldSecurityProfiles
+Processing Component: EntityRelationships
+Processing Component: optionsets
+ - hel_severity
+ - hel_skills
+
+Unmanaged Extract complete.
+
+Skipping localization
+Processing Component: Entities
+ - hel_asset
+ - hel_AssetTelemetry
+ - hel_ComplianceRule
+ - hel_EngineerProfile
+ - hel_FieldNote
+ - hel_Inspection
+ - hel_IntegrationLog
+ - hel_Outage
+ - hel_Region
+ - hel_RiskScore
+ - hel_SlaDefinition
+ - hel_Substation
+ - hel_WorkOrder
+ - SystemUser
+
+Managed Extract complete.
+
+
+Unpacked Solution.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+
+Unpacking Solution...
+Read-only files will be over-written or deleted.
+
+Extracting C:\dev\helios-platform\artifacts\HELIOSLogic.zip and C:\dev\helios-platform\artifacts\HELIOSLogic_managed.zip to C:\dev\helios-platform\solutions\HELIOSLogic
+
+Skipping localization
+
+Unmanaged Extract complete.
+
+Skipping localization
+
+Managed Extract complete.
+
+
+Unpacked Solution.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+
+Unpacking Solution...
+Read-only files will be over-written or deleted.
+
+Extracting C:\dev\helios-platform\artifacts\HELIOSAutomation.zip and C:\dev\helios-platform\artifacts\HELIOSAutomation_managed.zip to C:\dev\helios-platform\solutions\HELIOSAutomation
+
+Skipping localization
+
+Unmanaged Extract complete.
+
+Skipping localization
+
+Managed Extract complete.
+
+
+Unpacked Solution.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+
+Unpacking Solution...
+Read-only files will be over-written or deleted.
+
+Extracting C:\dev\helios-platform\artifacts\HELIOSAgent.zip and C:\dev\helios-platform\artifacts\HELIOSAgent_managed.zip to C:\dev\helios-platform\solutions\HELIOSAgent
+
+Skipping localization
+
+Unmanaged Extract complete.
+
+Skipping localization
+
+Managed Extract complete.
+
+
+Unpacked Solution.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+Connected as 1070f820-8eb7-44fa-a135-f094d5c15310
+Connected to... HELIOS DEV
+
+Starting Solution Export...
+Solution export succeeded.
+
+Unpacking Solution...
+Read-only files will be over-written or deleted.
+
+Extracting C:\dev\helios-platform\artifacts\HELIOSExperience.zip and C:\dev\helios-platform\artifacts\HELIOSExperience_managed.zip to C:\dev\helios-platform\solutions\HELIOSExperience
+
+Skipping localization
+Processing Component: Entities
+ - hel_asset
+ - hel_EngineerProfile
+ - hel_Inspection
+ - hel_Outage
+ - hel_Substation
+ - hel_WorkOrder
+Processing Component: Workflows
+ - Lock closed outage
+Processing Component: WebResources
+ - hel_outageForm.js
+Processing Component: CustomControls
+ - Helios.AssetHealthGauge
+ - Helios.HeliosNetworkHeatmap
+Processing Component: AppModuleSiteMaps
+ - hel_HELIOSOperationsHub
+Processing Component: AppModules
+ - hel_HELIOSOperationsHub
+Processing Component: CanvasApps
+ - hel_heliosdispatchboard_3214c
+ - hel_heliosoperationshubdefaultcommandlibrary_121cf
+ - hel_heliospcfharness_e7bba
+
+Unmanaged Extract complete.
+
+Skipping localization
+Processing Component: Entities
+ - hel_asset
+ - hel_EngineerProfile
+ - hel_Inspection
+ - hel_Outage
+ - hel_Substation
+ - hel_WorkOrder
+Processing Component: AppModuleSiteMaps
+ - hel_HELIOSOperationsHub
+Processing Component: AppModules
+ - hel_HELIOSOperationsHub
+
+Managed Extract complete.
+
+
+There are 2 unnecessary files
+Deleting files...
+
+Unpacked Solution.

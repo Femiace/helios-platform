@@ -60,11 +60,11 @@
                       </cell>
                     </row>
                     <row>
-                      <cell id="{171d698a-ce15-4f1e-82c1-2d750fb97cd3}" locklevel="0" colspan="1" rowspan="1" labelid="{6620b058-73db-450d-8feb-35c05fca354c}">
+                      <cell id="{171d698a-ce15-4f1e-82c1-2d750fb97cd3}" locklevel="0" colspan="1" rowspan="1" labelid="{6620b058-73db-450d-8feb-35c05fca354c}" showlabel="false">
                         <labels>
                           <label description="Health Index" languagecode="1033" />
                         </labels>
-                        <control id="hel_healthindex" classid="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}" datafieldname="hel_healthindex" disabled="false" />
+                        <control id="hel_healthindex" classid="{F9A8A302-114E-466A-B582-6771B2AE0D92}" datafieldname="hel_healthindex" disabled="false" uniqueid="{ccada396-7cf1-4a07-a7f5-ad772a70eaf5}" />
                       </cell>
                     </row>
                     <row>
@@ -248,6 +248,42 @@
         <Role Id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
         <Role Id="{e3497220-25ba-aa7e-b7f2-f543dcd7fa7d}" />
       </DisplayConditions>
+      <controlDescriptions>
+        <controlDescription forControl="{ccada396-7cf1-4a07-a7f5-ad772a70eaf5}">
+          <customControl id="{C3EFE0C3-0EC6-42BE-8349-CBD9079DFD8E}">
+            <parameters>
+              <datafieldname>hel_healthindex</datafieldname>
+            </parameters>
+          </customControl>
+          <customControl formFactor="0" name="hel_Helios.AssetHealthGauge">
+            <parameters>
+              <healthIndex type="Decimal">hel_healthindex</healthIndex>
+              <serialNumber type="SingleLine.Text">hel_serialnumber</serialNumber>
+              <assetId type="SingleLine.Text">hel_assetid</assetId>
+              <warningThreshold type="Whole.None" static="true">60</warningThreshold>
+              <criticalThreshold type="Whole.None" static="true">40</criticalThreshold>
+            </parameters>
+          </customControl>
+          <customControl formFactor="2" name="hel_Helios.AssetHealthGauge">
+            <parameters>
+              <healthIndex type="Decimal">hel_healthindex</healthIndex>
+              <serialNumber type="SingleLine.Text">hel_serialnumber</serialNumber>
+              <assetId type="SingleLine.Text">hel_assetid</assetId>
+              <warningThreshold type="Whole.None" static="true">60</warningThreshold>
+              <criticalThreshold type="Whole.None" static="true">40</criticalThreshold>
+            </parameters>
+          </customControl>
+          <customControl formFactor="1" name="hel_Helios.AssetHealthGauge">
+            <parameters>
+              <healthIndex type="Decimal">hel_healthindex</healthIndex>
+              <serialNumber type="SingleLine.Text">hel_serialnumber</serialNumber>
+              <assetId type="SingleLine.Text">hel_assetid</assetId>
+              <warningThreshold type="Whole.None" static="true">60</warningThreshold>
+              <criticalThreshold type="Whole.None" static="true">40</criticalThreshold>
+            </parameters>
+          </customControl>
+        </controlDescription>
+      </controlDescriptions>
     </form>
     <IsCustomizable>1</IsCustomizable>
     <CanBeDeleted>1</CanBeDeleted>

@@ -15,6 +15,43 @@
           <cell name="hel_voltagelevel" width="118" />
           <cell name="hel_customerscount" width="138" />
         </row>
+        <controlDescriptions>
+          <controlDescription>
+            <customControl id="{E7A81278-8635-4d9e-8D4D-59480B391C5B}">
+              <parameters />
+            </customControl>
+            <customControl name="hel_Helios.HeliosNetworkHeatmap" formFactor="0">
+              <parameters>
+                <data-set name="substations">
+                  <ViewId>00000000-0000-0000-0000-000000000000</ViewId>
+                  <heatValue>hel_customerscount</heatValue>
+                  <tileLabel>hel_name</tileLabel>
+                </data-set>
+                <pageSize static="true" type="Whole.None">12</pageSize>
+              </parameters>
+            </customControl>
+            <customControl name="hel_Helios.HeliosNetworkHeatmap" formFactor="1">
+              <parameters>
+                <data-set name="substations">
+                  <ViewId>00000000-0000-0000-0000-000000000000</ViewId>
+                  <heatValue>hel_customerscount</heatValue>
+                  <tileLabel>hel_name</tileLabel>
+                </data-set>
+                <pageSize static="true" type="Whole.None">12</pageSize>
+              </parameters>
+            </customControl>
+            <customControl name="hel_Helios.HeliosNetworkHeatmap" formFactor="2">
+              <parameters>
+                <data-set name="substations">
+                  <ViewId>00000000-0000-0000-0000-000000000000</ViewId>
+                  <heatValue>hel_customerscount</heatValue>
+                  <tileLabel>hel_name</tileLabel>
+                </data-set>
+                <pageSize static="true" type="Whole.None">12</pageSize>
+              </parameters>
+            </customControl>
+          </controlDescription>
+        </controlDescriptions>
       </grid>
     </layoutxml>
     <querytype>0</querytype>
@@ -22,11 +59,11 @@
       <fetch version="1.0" output-format="xml-platform" mapping="logical">
         <entity name="hel_substation">
           <attribute name="hel_name" />
-          <attribute name="hel_substationid" />
           <attribute name="hel_region" />
           <attribute name="hel_voltagelevel" />
           <attribute name="hel_customerscount" />
           <order attribute="hel_region" descending="false" />
+          <attribute name="hel_substationid" />
         </entity>
       </fetch>
     </fetchxml>

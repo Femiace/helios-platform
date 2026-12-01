@@ -1,0 +1,3 @@
+﻿HELIOSCore view file references the heatmap: line 23
+HELIOSCore form file references the gauge: {9aad493e-4bb0-f111-aaac-002248c75f1e}.xml
+HELIOSCore form file references the gauge: {9aad493e-4bb0-f111-aaac-002248c75f1e}_managed.xml
