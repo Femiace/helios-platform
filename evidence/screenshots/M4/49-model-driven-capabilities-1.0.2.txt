@@ -1,0 +1,8 @@
+index.ts:51 [AssetHealthGauge] constructor
+index.ts:63 [AssetHealthGauge] init {userName: '# Helios Admin', languageId: 1033, client: 'Web', formFactor: 1, allocatedWidth: -1, …}
+index.ts:75 [AssetHealthGauge] capabilities {useWebApi: true, webApi: true, lookup: true, barcode: false}
+index.ts:88 [AssetHealthGauge] updateView #1 {updatedProperties: Array(0), raw: 35, formatted: '35.00', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001', …}
+PlatformServices.ts:96 [AssetHealthGauge.services] retrieveMultipleRecords {entity: 'hel_inspection', query: '?$select=hel_name,hel_inspectiondate,hel_resulting…248c75f1e&$orderby=hel_inspectiondate desc&$top=5'}
+PlatformServices.ts:111 [AssetHealthGauge.services] inspections loaded {count: 1}
+index.ts:88 [AssetHealthGauge] updateView #2 {updatedProperties: Array(1), raw: 35, formatted: '35.00', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001', …}
+index.ts:88 [AssetHealthGauge] updateView #3 {updatedProperties: Array(1), raw: 35, formatted: '35.00', assetId: 'c842eff1-b3ab-f111-aaac-002248c75f1e', serialNumber: 'TX-N-0001', …}

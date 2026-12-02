@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>hel_heliospcfharness_e7bba</Name>
-  <AppVersion>2026-11-23T14:31:16Z</AppVersion>
+  <AppVersion>2026-12-02T00:18:35Z</AppVersion>
   <Status>Ready</Status>
   <CreatedByClientVersion>3.26103.35.0</CreatedByClientVersion>
   <MinClientVersion>3.26103.35.0</MinClientVersion>
@@ -10,12 +10,12 @@
   <GalleryItemId xsi:nil="true"></GalleryItemId>
   <BackgroundColor>RGBA(0,176,240,1)</BackgroundColor>
   <DisplayName>HELIOS PCF Harness</DisplayName>
-  <Description xsi:nil="true"></Description>
-  <CommitMessage xsi:nil="true"></CommitMessage>
-  <Publisher xsi:nil="true"></Publisher>
+  <Description></Description>
+  <CommitMessage></CommitMessage>
+  <Publisher></Publisher>
   <AuthorizationReferences>[]</AuthorizationReferences>
   <ConnectionReferences>{}</ConnectionReferences>
-  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"NotSpecified","environmentName":"default.cds","overrideValues":{"status":"NotSpecified","environmentVariableName":""}},"dataSources":{"Substations":{"entitySetName":"hel_substations","logicalName":"hel_substation"}},"components":[{"componentName":"CustomControl","identifier":"hel_Helios.HeliosNetworkHeatmap","identifierType":"LogicalName","capabilities":{"pcfExternalServiceUsageAllowed":false}},{"componentName":"CustomControl","identifier":"hel_Helios.AssetHealthGauge","identifierType":"LogicalName","capabilities":{"pcfExternalServiceUsageAllowed":false}}]}}</DatabaseReferences>
+  <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified","environmentVariableName":""}},"dataSources":{"Substations":{"entitySetName":"hel_substations","logicalName":"hel_substation"}},"components":[{"componentName":"CustomControl","identifier":"hel_Helios.HeliosNetworkHeatmap","identifierType":"LogicalName","capabilities":{"pcfExternalServiceUsageAllowed":false}},{"componentName":"CustomControl","identifier":"hel_Helios.AssetHealthGauge","identifierType":"LogicalName","capabilities":{"pcfExternalServiceUsageAllowed":false}}]}}</DatabaseReferences>
   <AppComponents>[]</AppComponents>
   <AppComponentDependencies>[]</AppComponentDependencies>
   <CanConsumeAppPass>1</CanConsumeAppPass>
@@ -24,7 +24,7 @@
   <AdminControlBypassConsent>0</AdminControlBypassConsent>
   <EmbeddedApp xsi:nil="true"></EmbeddedApp>
   <IntroducedVersion>1.0</IntroducedVersion>
-  <CdsDependencies>{"cdsdependencies":[{"logicalname":"hel_substation","componenttype":1},{"dependencyid":"","logicalname":"hel_Helios.HeliosNetworkHeatmap","componenttype":66,"componenttypeplatformname":"CustomControl"},{"dependencyid":"","logicalname":"hel_Helios.AssetHealthGauge","componenttype":66,"componenttypeplatformname":"CustomControl"}]}</CdsDependencies>
+  <CdsDependencies>{"cdsdependencies":[{"componenttype":1,"logicalname":"hel_substation"},{"componenttype":66,"logicalname":"hel_Helios.HeliosNetworkHeatmap","componenttypeplatformname":"CustomControl"},{"componenttype":66,"logicalname":"hel_Helios.AssetHealthGauge","componenttypeplatformname":"CustomControl"}]}</CdsDependencies>
   <IsCustomizable>1</IsCustomizable>
   <BackgroundImageUri>/CanvasApps/hel_heliospcfharness_e7bba_BackgroundImageUri</BackgroundImageUri>
   <DocumentUri>/CanvasApps/hel_heliospcfharness_e7bba_DocumentUri.msapp</DocumentUri>

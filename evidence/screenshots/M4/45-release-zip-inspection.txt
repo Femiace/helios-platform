@@ -1,0 +1,18 @@
+﻿Built zip: C:\dev\helios-platform\src\cdsproj\HELIOSExperience\bin\Release\HELIOSExperience.zip
+Entries: 24
+Controls entries:
+  Controls/hel_Helios.AssetHealthGauge/ControlManifest.xml  2226 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/ControlManifest.xml  2146 bytes
+  Controls/hel_Helios.AssetHealthGauge/bundle.js  14201 bytes
+  Controls/hel_Helios.AssetHealthGauge/bundle.js.LICENSE.txt  158 bytes
+  Controls/hel_Helios.AssetHealthGauge/strings/AssetHealthGauge.1033.resx  2824 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/bundle.js  14461 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/bundle.js.LICENSE.txt  170 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/strings/HeliosNetworkHeatmap.1033.resx  2447 bytes
+  Controls/hel_Helios.AssetHealthGauge/ControlManifest.xml  control version=1.0.3
+  Controls/hel_Helios.HeliosNetworkHeatmap/ControlManifest.xml  control version=1.0.2
+  Controls/hel_Helios.AssetHealthGauge/bundle.js  sourceMappingURL present=False  first 60 chars: /*! For license information please see bundle.js.LICENSE.txt
+  Controls/hel_Helios.HeliosNetworkHeatmap/bundle.js  sourceMappingURL present=False  first 60 chars: /*! For license information please see bundle.js.LICENSE.txt
+Solution version: 1.1.0.0
+Managed: 0
+RootComponent type 66 entries: 2

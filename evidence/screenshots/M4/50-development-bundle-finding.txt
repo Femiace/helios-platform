@@ -1,0 +1,47 @@
+﻿--- first Release inspection, before the fix (file 45 at that time) ---
+Built zip: C:\dev\helios-platform\src\cdsproj\HELIOSExperience\bin\Release\HELIOSExperience.zip
+Entries: 22
+Controls entries:
+  Controls/hel_Helios.AssetHealthGauge/ControlManifest.xml  2226 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/ControlManifest.xml  2146 bytes
+  Controls/hel_Helios.AssetHealthGauge/bundle.js  37424 bytes
+  Controls/hel_Helios.AssetHealthGauge/strings/AssetHealthGauge.1033.resx  2824 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/bundle.js  39047 bytes
+  Controls/hel_Helios.HeliosNetworkHeatmap/strings/HeliosNetworkHeatmap.1033.resx  2447 bytes
+  Controls/hel_Helios.AssetHealthGauge/ControlManifest.xml  control version=1.0.2
+  Controls/hel_Helios.HeliosNetworkHeatmap/ControlManifest.xml  control version=1.0.1
+Solution version: 1.1.0.0
+Managed: 0
+RootComponent type 66 entries: 3
+--- built zip, every line containing type="66" ---
+<RootComponent type="66" schemaName="hel_Helios.AssetHealthGauge" behavior="0" />
+<RootComponent type="66" schemaName="hel_Helios.HeliosNetworkHeatmap" behavior="0" />
+<Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2611.1008)">
+--- unpacked folder from Part A, every line containing type="66" ---
+<RootComponent type="66" schemaName="hel_Helios.AssetHealthGauge" behavior="0" />
+<RootComponent type="66" schemaName="hel_Helios.HeliosNetworkHeatmap" behavior="0" />
+<Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2611.1008)">
+--- unpacked Controls folder ---
+hel_Helios.AssetHealthGauge
+hel_Helios.HeliosNetworkHeatmap
+--- built zip, every line containing type="66" ---
+<RootComponent type="66" schemaName="hel_Helios.AssetHealthGauge" behavior="0" />
+<RootComponent type="66" schemaName="hel_Helios.HeliosNetworkHeatmap" behavior="0" />
+<Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2611.1008)">
+--- unpacked folder from Part A, every line containing type="66" ---
+<RootComponent type="66" schemaName="hel_Helios.AssetHealthGauge" behavior="0" />
+<RootComponent type="66" schemaName="hel_Helios.HeliosNetworkHeatmap" behavior="0" />
+<Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2611.1008)">
+--- unpacked Controls folder ---
+hel_Helios.AssetHealthGauge
+hel_Helios.HeliosNetworkHeatmap
+--- MissingDependency entries that require PowerAppsOneGrid: 1 ---
+<MissingDependency> <Required type="66" schemaName="Microsoft.PowerApps.PowerAppsOneGrid" displayName="Microsoft.PowerApps.PowerAppsOneGrid" solution="BaseCustomControlsCore (9.0.2611.1008)"> <package appName="Base Custom Controls" version="9.0.2611.1008">BaseCustomControlsCore (9.0.2611.1008)</package> </Required> <Dependent type="60" displayName="Outage Event Main" parentDisplayName="Outage Event" id="{11ea28cf-6aaf-f111-aaac-002248c75f1e}" /> </MissingDependency>
+--- 44-release-build.txt: lines from the pcf build, if it ran ---
+2 of 3 projects are up-to-date for restore.
+--- Microsoft.PowerApps.MSBuild.Pcf targets: how the build mode is chosen ---
+C:\Users\User2\.nuget\packages\microsoft.powerapps.msbuild.pcf\1.52.1\build\Microsoft.PowerApps.MSBuild.Pcf.targets
+  line 35: <PcfBuildMode Condition="'$(PcfBuildMode)' == ''">production</PcfBuildMode>
+  line 56: <Exec Command="npm run clean -- --noColor --buildMode $(PcfBuildMode) --outDir &quot;$(PcfOutputPath)&quot; --buildSource $(BuildSource)" CustomErrorRegularExpression="$(PcfErrorRegEx)"/>
+  line 64: <Exec Command="npm run rebuild -- --noColor --buildMode $(PcfBuildMode) --outDir &quot;$(PcfOutputPath)&quot; --buildSource $(BuildSource)" CustomErrorRegularExpression="$(PcfErrorRegEx)"/>
+  line 100: <Exec Command="npm run build -- --noColor --buildMode $(PcfBuildMode) --outDir &quot;$(PcfOutputPath)&quot; --buildSource $(BuildSource)" CustomErrorRegularExpression="$(PcfErrorRegEx)"/>

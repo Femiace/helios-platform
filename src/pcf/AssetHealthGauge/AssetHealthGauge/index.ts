@@ -26,6 +26,10 @@ const TOKEN_FOR_BAND: Record<HealthBand, string> = {
     unknown: "colorNeutralForeground3"
 };
 
+function sameCapabilities(a: IHostCapabilities, b: IHostCapabilities): boolean {
+    return a.useWebApi === b.useWebApi && a.webApi === b.webApi && a.lookup === b.lookup && a.barcode === b.barcode;
+}
+
 export class AssetHealthGauge implements ComponentFramework.ReactControl<IInputs, IOutputs> {
     private notifyOutputChanged: () => void;
     private services: PlatformServices;
@@ -46,20 +50,26 @@ export class AssetHealthGauge implements ComponentFramework.ReactControl<IInputs
         this.notifyOutputChanged = notifyOutputChanged;
         context.mode.trackContainerResize(true);
 
-        // Platform services and capability checks are one-time setup, so they live in init.
+        // Platform services are one-time setup, so they live in init. The
+        // capabilities are read here for the log and read again on every
+        // updateView, because one of them comes from an input property and
+        // a host may change it, or not have it ready before the first updateView.
         this.services = new PlatformServices(context);
         this.capabilities = this.services.getCapabilities();
 
         console.log(`${LOG} init`, {
             userName: context.userSettings.userName,
             languageId: context.userSettings.languageId,
+            client: context.client.getClient(),
             formFactor: context.client.getFormFactor(),
             allocatedWidth: context.mode.allocatedWidth,
             fluentTheme: context.fluentDesignLanguage ? "provided" : "not provided",
             isDarkTheme: context.fluentDesignLanguage?.isDarkTheme ?? false,
-            capabilities: this.capabilities,
             restoredState: state
         });
+        // Logged on its own line with flat values, so a saved console log shows
+        // every flag instead of the word Object.
+        console.log(`${LOG} capabilities`, this.capabilities);
     }
 
     public updateView(context: ComponentFramework.Context<IInputs>): React.ReactElement {
@@ -68,12 +78,19 @@ export class AssetHealthGauge implements ComponentFramework.ReactControl<IInputs
         const p = context.parameters;
         this.currentValue = p.healthIndex.raw;
 
+        const capabilities = this.services.getCapabilities();
+        if (!sameCapabilities(capabilities, this.capabilities)) {
+            console.log(`${LOG} capabilities changed`, capabilities);
+            this.capabilities = capabilities;
+        }
+
         console.log(`${LOG} updateView #${this.updateCount}`, {
             updatedProperties: context.updatedProperties,
             raw: p.healthIndex.raw,
             formatted: p.healthIndex.formatted,
             assetId: p.assetId.raw,
             serialNumber: p.serialNumber.raw,
+            useWebApi: p.useWebApi?.raw,
             allocatedWidth: context.mode.allocatedWidth,
             allocatedHeight: context.mode.allocatedHeight,
             disabled: context.mode.isControlDisabled

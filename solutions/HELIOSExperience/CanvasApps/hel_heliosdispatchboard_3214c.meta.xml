@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <CanvasApp xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <Name>hel_heliosdispatchboard_3214c</Name>
-  <AppVersion>2026-09-15T13:57:16Z</AppVersion>
+  <AppVersion>2026-12-02T00:18:36Z</AppVersion>
   <Status>Ready</Status>
   <CreatedByClientVersion>3.26085.11.0</CreatedByClientVersion>
   <MinClientVersion>3.26085.11.0</MinClientVersion>
@@ -10,9 +10,9 @@
   <GalleryItemId xsi:nil="true"></GalleryItemId>
   <BackgroundColor>RGBA(0,176,240,1)</BackgroundColor>
   <DisplayName>HELIOS Dispatch Board</DisplayName>
-  <Description xsi:nil="true"></Description>
-  <CommitMessage xsi:nil="true"></CommitMessage>
-  <Publisher xsi:nil="true"></Publisher>
+  <Description></Description>
+  <CommitMessage></CommitMessage>
+  <Publisher></Publisher>
   <AuthorizationReferences>[]</AuthorizationReferences>
   <ConnectionReferences>{}</ConnectionReferences>
   <DatabaseReferences>{"default.cds":{"databaseDetails":{"referenceType":"Environmental","environmentName":"default.cds","overrideValues":{"status":"NotSpecified","environmentVariableName":""}},"dataSources":{"Outage Events":{"entitySetName":"hel_outages","logicalName":"hel_outage"},"Work Orders":{"entitySetName":"hel_workorders","logicalName":"hel_workorder"},"Engineer Profiles":{"entitySetName":"hel_engineerprofiles","logicalName":"hel_engineerprofile"},"Users":{"entitySetName":"systemusers","logicalName":"systemuser"},"Regions":{"entitySetName":"hel_regions","logicalName":"hel_region"}}}}</DatabaseReferences>
@@ -24,7 +24,7 @@
   <AdminControlBypassConsent>0</AdminControlBypassConsent>
   <EmbeddedApp xsi:nil="true"></EmbeddedApp>
   <IntroducedVersion>1.0</IntroducedVersion>
-  <CdsDependencies>{"cdsdependencies":[{"logicalname":"hel_outage","componenttype":1},{"logicalname":"hel_workorder","componenttype":1},{"logicalname":"hel_engineerprofile","componenttype":1},{"logicalname":"systemuser","componenttype":1},{"logicalname":"hel_region","componenttype":1}]}</CdsDependencies>
+  <CdsDependencies>{"cdsdependencies":[{"componenttype":1,"logicalname":"hel_outage"},{"componenttype":1,"logicalname":"hel_workorder"},{"componenttype":1,"logicalname":"hel_engineerprofile"},{"componenttype":1,"logicalname":"systemuser"},{"componenttype":1,"logicalname":"hel_region"}]}</CdsDependencies>
   <IsCustomizable>1</IsCustomizable>
   <BackgroundImageUri>/CanvasApps/hel_heliosdispatchboard_3214c_BackgroundImageUri</BackgroundImageUri>
   <DocumentUri>/CanvasApps/hel_heliosdispatchboard_3214c_DocumentUri.msapp</DocumentUri>

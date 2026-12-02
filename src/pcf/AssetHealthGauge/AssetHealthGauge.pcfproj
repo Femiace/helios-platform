@@ -11,6 +11,7 @@
     <Name>AssetHealthGauge</Name>
     <ProjectGuid>6ca6efd2-9d3f-4de2-8c84-0614dbf8da14</ProjectGuid>
     <OutputPath>$(MSBuildThisFileDirectory)out\controls</OutputPath>
+    <PcfBuildMode>production</PcfBuildMode>
   </PropertyGroup>
 
   <PropertyGroup>

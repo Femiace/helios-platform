@@ -11,6 +11,7 @@
     <Name>HeliosNetworkHeatmap</Name>
     <ProjectGuid>53ebfc27-59ad-45eb-aee3-15de7aeafd14</ProjectGuid>
     <OutputPath>$(MSBuildThisFileDirectory)out\controls</OutputPath>
+    <PcfBuildMode>production</PcfBuildMode>
   </PropertyGroup>
 
   <PropertyGroup>

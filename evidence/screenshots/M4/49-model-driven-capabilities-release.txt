@@ -1,0 +1,8 @@
+bundle.js:2 [AssetHealthGauge] constructor
+bundle.js:2 [AssetHealthGauge] init Object
+bundle.js:2 [AssetHealthGauge] capabilities Objectbarcode: falselookup: trueuseWebApi: truewebApi: true[[Prototype]]: Object
+bundle.js:2 [AssetHealthGauge] updateView #1 Object
+bundle.js:2 [AssetHealthGauge.services] retrieveMultipleRecords Object
+bundle.js:2 [AssetHealthGauge.services] inspections loaded Object
+bundle.js:2 [AssetHealthGauge] updateView #2 Object
+bundle.js:2 [AssetHealthGauge] updateView #3 Object

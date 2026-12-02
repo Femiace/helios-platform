@@ -92,7 +92,13 @@ const Tile = (props: { tile: ITile; min: number; max: number; selected: boolean;
 
 const describePages = (snapshot: IDatasetSnapshot): string => {
     const p = snapshot.paging;
-    const total = p.totalResultCount < 0 ? "more than 5,000" : String(p.totalResultCount);
+    // -1 means different things per host: a model-driven grid sends it when the
+    // view holds more than 5,000 rows, a canvas Dataverse source may send it
+    // whenever it has not counted. The control cannot tell which, so it says so.
+    const loaded =
+        p.totalResultCount < 0
+            ? `${p.loadedCount} loaded, total not reported by this host`
+            : `${p.loadedCount} loaded of ${p.totalResultCount} rows`;
     const size = p.pageSize === null ? "unknown" : String(p.pageSize);
     const range =
         p.firstPageNumber === null || p.lastPageNumber === null
@@ -100,7 +106,7 @@ const describePages = (snapshot: IDatasetSnapshot): string => {
             : p.firstPageNumber === p.lastPageNumber
               ? `page ${p.firstPageNumber}`
               : `pages ${p.firstPageNumber} to ${p.lastPageNumber}`;
-    return `${p.loadedCount} loaded of ${total} rows, page size ${size}, ${range}.`;
+    return `${loaded}, page size ${size}, ${range}.`;
 };
 
 const describeSort = (snapshot: IDatasetSnapshot): string => {
