@@ -1,0 +1,15 @@
+﻿--- git status for the unpacked solution ---
+ M solutions/HELIOSExperience/CanvasApps/hel_heliosoperationshubdefaultcommandlibrary_121cf.meta.xml
+ D solutions/HELIOSExperience/CanvasApps/hel_heliosoperationshubdefaultcommandlibrary_48887_BackgroundImageUri
+ D solutions/HELIOSExperience/CanvasApps/hel_heliosoperationshubdefaultcommandlibrary_56441_DocumentUri.msapp
+ D solutions/HELIOSExperience/CanvasApps/hel_heliospcfharness_e7bba.meta.xml
+ D solutions/HELIOSExperience/CanvasApps/hel_heliospcfharness_e7bba_AdditionalUris0_identity.json
+ D solutions/HELIOSExperience/CanvasApps/hel_heliospcfharness_e7bba_BackgroundImageUri
+ D solutions/HELIOSExperience/CanvasApps/hel_heliospcfharness_e7bba_DocumentUri.msapp
+ M solutions/HELIOSExperience/Other/Solution.xml
+?? solutions/HELIOSExperience/CanvasApps/hel_heliosoperationshubdefaultcommandlibrary_00071_DocumentUri.msapp
+?? solutions/HELIOSExperience/CanvasApps/hel_heliosoperationshubdefaultcommandlibrary_03468_BackgroundImageUri
+--- canvas app root components left in Solution.xml ---
+<RootComponent type="300" schemaName="hel_heliosdispatchboard_3214c" behavior="0" />
+<RootComponent type="300" schemaName="hel_heliosoperationshubdefaultcommandlibrary_121cf" behavior="0" />
+<Dependent type="300" schemaName="hel_heliosdispatchboard_3214c" displayName="HELIOS Dispatch Board" />

@@ -1,0 +1,15 @@
+﻿--- pac solution list at module close: no pac pcf push wrapper solution present ---
+Connected as helios@Femiaceoutlook.onmicrosoft.com
+Connected to... HELIOS DEV
+
+Listing all Solutions from the current Dataverse organization...
+Unique Name               Friendly Name                         Version Managed
+msdyn_AIBuilderSampleData AI Sample Data                        1.0.0.6 True
+Crf8066                   Common Data Services Default Solution 1.0.0.0 False
+Default                   Default Solution                      1.0     False
+HELIOSAgent               HELIOS Agent                          1.0.0.0 False
+HELIOSAutomation          HELIOS Automation                     1.0.0.0 False
+HELIOSCore                HELIOS Core                           1.0.0.0 False
+HELIOSExperience          HELIOS Experience                     1.1.0.0 False
+HELIOSLogic               HELIOS Logic                          1.0.0.0 False
+
